@@ -1,3 +1,5 @@
 pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
 rootProject.name = 'Kurs'
 include ':app'
+
+dependencyResolutionManagement { repositories { google(); mavenCentral() } }
