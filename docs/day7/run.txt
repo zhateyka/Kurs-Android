@@ -1,0 +1,12 @@
+PASS date
+PASS cross
+PASS nominal
+PASS comma
+PASS round
+PASS zero
+PASS reject []
+PASS reject [-1]
+PASS reject [1,5.2]
+PASS reject [1234567890123]
+PASS invalid nominal
+PASS cache roundtrip
