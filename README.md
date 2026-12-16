@@ -32,5 +32,3 @@ java -cp build/checks ru.study.kurs.Checks
 ## Документация
 
 [Требования](docs/day1/ТЗ.md) · [Структура работ](docs/day1/WBS.png) · [Классы](docs/day2/classes.png) · [Пересчёт](docs/day2/convert.png) · [Обновление](docs/day2/update.png) · [Руководство пользователя](docs/user_guide.md)
-
-Коммиты Practice Draft фиксируют подготовку материалов. Они не подтверждают индивидуальное авторство студентов.
