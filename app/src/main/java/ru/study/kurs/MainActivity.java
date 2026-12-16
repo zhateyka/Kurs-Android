@@ -52,6 +52,7 @@ public class MainActivity extends Activity {
         status=label("Загрузка курсов…",15);
         label("Сумма",14);
         amount=add(new EditText(this));
+        amount.setKeyListener(android.text.method.DigitsKeyListener.getInstance("0123456789.,-"));
         amount.setRawInputType(InputType.TYPE_CLASS_NUMBER|InputType.TYPE_NUMBER_FLAG_DECIMAL);
         amount.setTextSize(24); amount.setText("100");
         label("Из валюты",14);
