@@ -1,0 +1,23 @@
+PASS 12 digits
+PASS 4 decimals
+PASS JPY reverse
+PASS reject [1.00001]
+PASS reject [1e5]
+PASS reject [   ]
+PASS missing USD
+PASS missing EUR
+PASS duplicate currency
+PASS zero rate
+PASS date format
+PASS date
+PASS cross
+PASS nominal
+PASS comma
+PASS round
+PASS zero
+PASS reject []
+PASS reject [-1]
+PASS reject [1,5.2]
+PASS reject [1234567890123]
+PASS invalid nominal
+PASS EUR to USD
